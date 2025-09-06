@@ -1,0 +1,23 @@
+{
+  "name": "amazon",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3008",
+    "tailwind": "npx tailwindcss -i ./css/tailwind.css -o ./css/main.css --watch"
+    
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+    
+  },
+  
+  "description": ""
+}

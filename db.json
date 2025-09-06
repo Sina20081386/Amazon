@@ -1,0 +1,1211 @@
+{
+    "header":
+    [
+        {
+            "img":"https://channelx.world/wp-content/uploads/2022/11/Amazon-Canada-1-1024x683.jpg"
+
+        }
+
+
+    ],
+    "signin":
+    [
+        {
+            "text":"signin"
+        }
+    ],
+    "home":
+    [
+        {
+            "text":"Haul"
+        },
+
+        {
+
+            "text":"Amazon"
+
+        },
+
+        {
+            "text":"Basics"
+
+        },
+
+        {
+            "text":"Best"
+        },
+
+        {
+            "text":"Sellers"
+        },
+        {
+            "text":"Deals"
+        },
+        {
+            "text":"New"
+        },
+        {
+            "text":"Releases"
+        },
+        {
+            "text":"Home"
+        },
+        {
+            "text":"Gift Cards"
+        },
+        {
+            "text":"PC"
+        },
+        {
+            "text":"Subscribe & Save"
+        },
+        {
+            "text":"Video"
+        },
+        {
+            "text":"Music"
+        }
+    ],
+
+
+  
+
+    "location":[
+
+        {
+            "text":"Deliver to Iran, Islamic Repu... ⌵"
+        }
+
+
+
+    ],
+
+
+
+    "slide":
+    [
+
+        {
+            "img":"https://m.media-amazon.com/images/I/51l7ZOsRo7L._SR855,1368_.jpg"
+        },
+        {
+            "img":"https://m.media-amazon.com/images/I/61R7G24e7dL._SR855,1320_.jpg"
+        },
+        {
+            "img":"https://m.media-amazon.com/images/I/61Ld77LHXQL._SR855,1320_.jpg"
+        },
+        {
+            "img":"https://m.media-amazon.com/images/I/71FxOT7veuL._SR855,1368_.jpg"
+        },
+        {
+            "img":"https://m.media-amazon.com/images/I/61upHi2gzaL._SR855,1368_.jpg"
+        }
+
+
+
+    ],
+
+
+    "experience":
+
+    [
+
+        {
+            "text":"Sign in for the best experience"
+        }
+
+
+
+    ],
+    "securely":
+    [
+        {
+            "text":"Sign in securely"
+        }
+    ],
+    "create":
+    [
+        {
+            "text":"Create an account"
+        }
+    ],
+    
+    "Score":
+    [
+       {
+        "h2":"Score the top PCs & Accessories"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31aw+nYkUmL._SR420,420_.jpg",
+        "text":"Desktop"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31hqkoNqvTL._SR420,420_.jpg",
+        "text":"Laptops"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/217Arq+nObL._SR420,420_.jpg",
+        "text":"Hard Drives"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/312z6VjcSmL._SR420,420_.jpg",
+        "text":"PC Accessories"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+    "play":
+    [
+       {
+        "h2":"Plug in with our electronics"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/417NhPd56zL._SR420,420_.jpg",
+        "text":"Headphones"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41dMYqsSuGL._SR420,420_.jpg",
+        "text":"Tablets"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41gk0-eoy4L._SR420,420_.jpg",
+        "text":"Gaming"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41uuEMle6TL._SR420,420_.jpg",
+        "text":"Speakers"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+    "gym":
+    [
+       {
+        "h2":"Gear up to get fit"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41CutKsrzNL._SR420,420_.jpg",
+        "text":"Clothing"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41RKKF01YxL._SR420,420_.jpg",
+        "text":"Trackers"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41MjMjLh9BL._SR420,420_.jpg",
+        "text":"Equipment"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41idnUIEIZL._SR420,420_.jpg",
+        "text":"Deals"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+     "Apparel":
+    [
+       {
+        "h2":"Apparel under $25"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41DNYos4L1L._SR420,420_.jpg",
+        "text":"Women"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31-zpA1B2zL._SR420,420_.jpg",
+        "text":"Men"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41J+KoaCycL._SR420,420_.jpg",
+        "text":"Girls"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31YRD7rRprL._SR420,420_.jpg",
+        "text":"Boys"
+       },
+       {
+        "a":"Shop all"
+       }
+    ] ,  
+  
+
+
+
+
+
+
+
+         "Fantastic":
+    [
+       {
+        "h2":"Fantastic Finds for Home"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41opB3I6bHL._SR420,420_.jpg",
+        "text":"Kitchen"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31zR9dINh6L._SR420,420_.jpg",
+        "text":"Home Decor"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41bvMGlDk4L._SR420,420_.jpg",
+        "text":"Dining"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/314AasupNAL._SR420,420_.jpg",
+        "text":"Smart Home"
+       },
+       {
+        "a":"See more"
+       }
+    ],  
+
+
+
+
+     "Shine":
+    [
+       {
+        "h2":"Shine brighter with your fashion faves"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31iAfM94Q1L._SR420,420_.jpg",
+        "text":"Jewelry"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41RsxdVi8QL._SR420,420_.jpg",
+        "text":"Handbags"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41wBvSYrvWL._SR420,420_.jpg",
+        "text":"Footwear"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41Tsj3W9JHL._SR420,420_.jpg",
+        "text":"Beauty"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+
+
+
+         "Pc":
+    [
+       {
+        "h2":"Level up your PC here"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41SeoNqumwL._SR420,420_.jpg",
+        "text":"Laptops"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41hls0IW3XL._SR420,420_.jpg",
+        "text":"PCs"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41DUMIpCRRL._SR420,420_.jpg",
+        "text":"Hard Drives"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/410RcCBLHIL._SR420,420_.jpg",
+        "text":"Monitors"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+    
+
+
+     "Unveil":
+    [
+       {
+        "h2":"Unveil your radiance"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41+i4d+1YXL._SR420,420_.jpg",
+        "text":"Hair Care"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/4115ssxY8RL._SR420,420_.jpg",
+        "text":"Fragrances"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/51F8Stay1iL._SR420,420_.jpg",
+        "text":"Make-up"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41hBTWbTOvL._SR420,420_.jpg",
+        "text":"Skin Care"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+         "harmony":
+    [
+       {
+        "h2":"Home harmony"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41dEpCmTRFL._SR420,420_.jpg",
+        "text":"Kitchen essentials"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41cXdDKGU6L._SR420,420_.jpg",
+        "text":"Home comfort"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41EvbQ64I2L._SR420,420_.jpg",
+        "text":"Decorate with elegance"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41hJC3LJ2aL._SR420,420_.jpg",
+        "text":"Light it Right"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+
+         "Fashion":
+    [
+       {
+        "h2":"Home Fashion trends in Shoes"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41yqgtOqxPL._SR420,420_.jpg",
+        "text":"Women's"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41wfXsKdqEL._SR420,420_.jpg",
+        "text":"Men's"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41-zOL2WhXL._SR420,420_.jpg",
+        "text":"Kids'"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/4103VPrZvIL._SR420,420_.jpg",
+        "text":"All shoes"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+
+
+
+     "Shoes":
+    [
+       {
+        "h2":"Shoes Under $50"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31U967D6S3L._SR420,420_.jpg",
+        "text":"Women's"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31Wut-0nWqL._SR420,420_.jpg",
+        "text":"Men's"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31JVbBrAgDL._SR420,420_.jpg",
+        "text":"Girl's'"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41DEKPASTNL._SR420,420_.jpg",
+        "text":"Boy's"
+       },
+       {
+        "a":"Shop all"
+       }
+    ],
+
+
+
+
+    "animals":
+    [
+       {
+        "h2":"What you need for furry friends"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41eLkFePVUL._SR420,420_.jpg",
+        "text":"Dogs"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41OERaEZuaL._SR420,420_.jpg",
+        "text":"Cats"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/410BX1Aby0L._SR420,420_.jpg",
+        "text":"Small Pets"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/4172LJHm7gL._SR420,420_.jpg",
+        "text":"Deals"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+
+        "Video":
+    [
+       {
+        "h2":"Video games & accessories"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21HndQWZivL._SR200,200_.jpg",
+        "text":"Xbox controllers"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31L8hlUOKfL._SR200,200_.jpg",
+        "text":"Nintendo"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21+Ccbv5f5L._SR200,200_.jpg",
+        "text":"VR headsets"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21DOO2U+rQL._SR200,200_.jpg",
+        "text":"PS5 accessories"
+       },
+       {
+        "a":"Explore now"
+       }
+    ],
+
+
+
+
+       "Finds":
+    [
+       {
+        "h2":"Finds in Home"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/319RC1dCFNL._SR420,420_.jpg",
+        "text":"Bedsheets"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41+4Tvu3E0L._SR420,420_.jpg",
+        "text":"Pillows"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41u90AplYLL._SR420,420_.jpg",
+        "text":"Duvet Covers"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41iRkfbZX6L._SR420,420_.jpg",
+        "text":"Throws"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+    "fun":
+    [
+       {
+        "h2":"Have more fun with the family"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31uBBG+KvtL._SR420,420_.jpg",
+        "text":"Outdoor Play Sets"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31QJz8+ereL._SR420,420_.jpg",
+        "text":"Learning Toys"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/310Ke5y4pBL._SR420,420_.jpg",
+        "text":"Action Figures"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/416Kr1IKmgL._SR420,420_.jpg",
+        "text":"Pretend Play Toys"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+
+    "Deals":
+    [
+       {
+        "h2":"Deals on top categories"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41GibUzBeXL._SR420,420_.jpg",
+        "text":"Books"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41YDpSUai3L._SR420,420_.jpg",
+        "text":"Fashion"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41qG08jk3ML._SR420,420_.jpg",
+        "text":"PC"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41QFxGoW7IL._SR420,420_.jpg",
+        "text":"Beauty"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+    "style":
+    [
+       {
+        "h2":"Step into style"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41Ty8UTzIFL._SR420,420_.jpg",
+        "text":"Women's clothing"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41WzZLqiLEL._SR420,420_.jpg",
+        "text":"Women's shoes"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31oxb92GmqL._SR340,340_.jpg",
+        "text":"Men's clothing"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41iPIZIMh2L._SR340,340_.jpg",
+        "text":"Men's shoes"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+    "arrivals":
+    [
+       {
+        "h2":"New home arrivals under $50"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41I85MytToL._SR420,420_.jpg",
+        "text":"Kitchen & dining"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41mb6AUCJSL._SR420,420_.jpg",
+        "text":"Home improvement"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41J1-iazq6L._SR420,420_.jpg",
+        "text":"Décor"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/417HmRJ2WJL._SR420,420_.jpg",
+        "text":"Bedding & bath"
+       },
+       {
+        "a":"Shop the latest from Home"
+       }
+    ],
+
+
+
+    "Accessorize":
+    [
+       {
+        "h2":"Accessorize your life"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/413lM0C0PEL._SR420,420_.jpg",
+        "text":"Fashion accessories"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/410LHEUGZ5L._SR420,420_.jpg",
+        "text":"Men's accessories"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41IIOwmruhL._SR420,420_.jpg",
+        "text":"Health and beauty"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31KVFrr1USL._SR420,420_.jpg",
+        "text":"Sports"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+    "Discover":
+    [
+       {
+        "h2":"Discover the latest arrivals"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31zLfxfdJ1L._SR200,200_.jpg",
+        "text":"Electronics"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31cU8R+ZNFL._SR200,200_.jpg",
+        "text":"Home"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21vZBVKPsDL._SR200,200_.jpg",
+        "text":"Beauty"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21X3TF86YFL._SR200,200_.jpg",
+        "text":"Fashion"
+       },
+       {
+        "a":"Shop Deals"
+       }
+    ],
+
+
+
+
+    "beauty":
+    [
+       {
+        "h2":"Level up your beauty routine"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31aJyAdILmL._SR420,420_.jpg",
+        "text":"Makeup"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41MIeNiwdhL._SR420,420_.jpg",
+        "text":"Brushes"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31wSz8gA5wL._SR420,420_.jpg",
+        "text":"Sponges"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/21xHtP1ZnlL._SR420,420_.jpg",
+        "text":"Mirrors"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+
+
+    "Baby":
+    [
+       {
+        "h2":"Must have Baby products"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/712fV9oRPRL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/81fS8fcmCFL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/714CwhGszrL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71MdTu854bL._AC_SY400_.jpg"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+
+    "Handpicked":
+    [
+       {
+        "h2":"Handpicked home theater"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41Nldn0FGML._SR420,420_.jpg",
+        "text":"Televisions"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/4198T9z6hjL._SR420,420_.jpg",
+        "text":"Speakers"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41Z1yvPi2rL._SR420,420_.jpg",
+        "text":"Soundbars"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41J5MFD8nnL._SR420,420_.jpg",
+        "text":"Projectors"
+       },
+       {
+        "a":"See more products"
+       }
+    ],
+
+
+
+    "Girls":
+    [
+       {
+        "h2":"Girls’ everyday essentials"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/81hQINWRhTL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71X7V0H197L._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/81ercP15AfL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/81n5r-p3LdS._AC_SY400_.jpg"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+    "Curate":
+    [
+       {
+        "h2":"Curate your space"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/415fShfBidL._SR420,420_.jpg",
+        "text":"Candles"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41eHYxK1H4L._SR420,420_.jpg",
+        "text":"Stylish pillows"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41RqiI-5T5L._SR420,420_.jpg",
+        "text":"Indoor gardening"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41wRrAnGAJL._SR420,420_.jpg",
+        "text":"Storage organization"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+
+
+        "season":
+    [
+       {
+        "h2":"Look your best this season"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41u9C4AnoaL._SR420,420_.jpg",
+        "text":"For Her"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41mhTFj8EhL._SR420,420_.jpg",
+        "text":"For Him"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41VUN4-BMYL._SR420,420_.jpg",
+        "text":"For Teens"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/413w78Z-7PL._SR420,420_.jpg",
+        "text":"For Kids"
+       },
+       {
+        "a":"See more"
+       }
+    ],
+
+
+
+
+    "Build":
+    [
+       {
+        "h2":"Build your own computer"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/412McTqd49L._SR420,420_.jpg",
+        "text":"Processors"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41jGAn92j9L._SR420,420_.jpg",
+        "text":"Motherboards"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/310HkD62s3L._SR420,420_.jpg",
+        "text":"Power Supplies"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/31Ch4i88+9L._SR420,420_.jpg",
+        "text":"Cooling"
+       },
+       {
+        "a":"Shop all PC Building"
+       }
+    ],
+
+
+
+
+
+
+        "Book":
+    [
+       {
+        "h2":"Books you can't put down"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41GFVxxKgwL._SR420,420_.jpg",
+        "text":"Children's"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/419CThhzV6L._SR420,420_.jpg",
+        "text":"Mystery"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41xc5J9rTaL._SR420,420_.jpg",
+        "text":"Fiction"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/41w0AxX8G8L._SR420,420_.jpg",
+        "text":"Motivational books"
+       },
+       {
+        "a":"Shop more"
+       }
+    ],
+
+
+
+
+    "Camera":
+    [
+       {
+        "h2":"Popular Gifts in Camera"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/61aGRxNXyQL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/61GBFw5wNTL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/61yZgLITjmL._AC_SY400_.jpg"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/61UwaEoJNGL._AC_SY400_.jpg"
+       },
+       {
+        "a":"Shop now"
+       }
+    ],
+
+
+    "Travel":
+    [
+
+        {  
+            "text":"Travel Essentials for your next trip",
+            "img":"https://m.media-amazon.com/images/I/71f9hsOGWsL._SR1910,1910_.jpg"
+        }
+
+
+
+    ],
+
+    
+    "Toys":
+    [
+
+        {  
+            "text":"Toys Under $30",
+            "img":"https://m.media-amazon.com/images/I/61HgDXK2NvL._SR1050,1050_.jpg"
+        }
+
+
+
+    ],
+
+
+
+    "Yoga":
+    [
+
+        {  
+            "text":"Yoga needs under $50",
+            "img":"https://m.media-amazon.com/images/I/51euY80-ZXL._SR1050,1050_.jpg"
+        }
+
+
+
+    ],
+
+
+
+    "deals":
+    [
+
+        {  
+            "text":"Must-have deals for everyone",
+            "img":"https://m.media-amazon.com/images/I/91spAqh-E2L._SR1050,1050_.png"
+        }
+
+
+
+    ],
+
+
+
+
+    "Keep":
+    [
+
+        {  
+            "text":"_________You've reached the end. Keep exploring!_________"
+        }
+
+
+
+    ],
+
+
+
+    "Explore":
+    [
+       {
+        "h2":"Explore Departments"
+
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71wBEshTCUL._SR540,200_.png",
+        "text":"Beauty"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/61uornUdm-L._SR540,200_.png",
+        "text":"Home and Kitchen"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71sUjeGHWdL._SR540,200_.png",
+        "text":"Sports and Outdoors"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71JhsiGGjqL._SR540,200_.png",
+        "text":"Electronics"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/71OooRMu+tL._SR540,200_.png",
+        "text":"Outdoor Clothing"
+       },
+       {
+        "img":"https://m.media-amazon.com/images/I/7166hIvPMnL._SR540,200_.png",
+        "text":"Pet Supplies"
+       },
+       {
+        "a":"All Departments"
+       }
+    ],
+
+
+
+    "Up":
+    [
+        {
+            "text":"Top of page"
+        }
+
+    ],
+
+
+
+
+
+    "footer":[
+        {
+            "row":[
+                "Amazon.com",
+                "Your Lists",
+                "Gift Cards",
+                "Find a Gift",
+                "Browsing History",
+                "Your Returns"
+            ]
+        },
+        {
+            "row":[
+                "Your Orders",
+                "Amazon Live",
+                "Registry & Gift List",
+                "Your Account",
+                "Sell products on Amazon",
+                "Recalls and Product Safety Alerts",
+                "Customer Service"
+            ]
+        }
+
+
+
+    ],
+
+
+
+    "English":
+    [
+        {
+            "text":"English"
+        },
+        {
+            "text":"USD - U.S. Dollar"
+        },
+        {
+            "text":"United States"
+        }
+    ],
+
+
+
+    "Alredy":
+    [
+        {
+            "text":"Already a customer  ? Sign in"
+        }
+    ],
+
+
+
+    "Privacy":[
+        {
+            "text":"Conditions of Use"
+        },
+        {
+            "text":"Privacy Notice"
+        },
+        {
+            "text":"Consumer Health Data Privacy Disclosure"
+        },
+        {
+            "text":"Your Ads Privacy Choices"
+        }
+       
+    ],
+
+    "affiliates":[
+        
+          {
+          "text":"© 1996-2025, Amazon.com, Inc. or its affiliates"
+         }
+        
+    ]
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+}
